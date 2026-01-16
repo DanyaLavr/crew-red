@@ -1,0 +1,79 @@
+.sideMenu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 280px;
+  height: 100%;
+  background: #fff;
+  box-shadow: -4px 0 12px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  overflow-y: auto;
+  animation: slideIn 0.3s ease forwards;
+  z-index: 1000;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menuItem {
+  cursor: pointer;
+  padding: 10px 0;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menuItem:hover {
+  color: #0070f3;
+}
+
+.submenu {
+  list-style: none;
+  padding-left: 16px;
+  margin: 4px 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.submenuItem {
+  padding: 6px 0;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.submenuItem:hover {
+  color: #0070f3;
+}
+
+.openSubmenu {
+  max-height: 500px; /* достаточно для нескольких пунктов */
+}
+
+button {
+  margin-left: 10px;
+  cursor: pointer;
+  background: none;
+  border: 1px solid #0070f3;
+  color: #0070f3;
+  border-radius: 4px;
+  padding: 2px 6px;
+}
+
+button:hover {
+  background: #0070f3;
+  color: #fff;
+}
