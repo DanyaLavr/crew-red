@@ -1,27 +1,27 @@
 ### Clear
 
-![Clear](./clear.png)
+![Clear](./images/clear.png)
 
 ### Empty
 
-![Empty](./empty.png)
+![Empty](./images/empty.png)
 
 ### Number
 
-![Number](./number.png)
+![Number](./images/number.png)
 
 ### Password Clear
 
-![Password Clear](./password-clear.png)
+![Password Clear](./images/password-clear.png)
 
 ### Password
 
-![Password](./password.png)
+![Password](./images/password.png)
 
 ### Submenu
 
-![Submenu](./submenu.png)
+![Submenu](./images/submenu.png)
 
 ### Toast
 
-![Toast](./toast.png)
+![Toast](./images/toast.png)
